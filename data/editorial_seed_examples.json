@@ -1,0 +1,110 @@
+[
+  {
+    "id": "aave_tvl_update",
+    "project": "Aave",
+    "topic": "tvl_update",
+    "tone": "analytical",
+    "context": "Project: Aave\nTVL: $1.23B\n24h Change: up 2.5%\nMarket Cap: $10.5B",
+    "draft": "Aave's TVL is $1.23B, up 2.5% in 24h. The liquidity base is still moving higher, and that is showing up in TVL now.",
+    "output": "$1.23B TVL on Aave, up 2.5% in 24h. Not huge, but for a $10.5B asset that's still real size coming back."
+  },
+  {
+    "id": "eigenlayer_restaking",
+    "project": "EigenLayer",
+    "topic": "news",
+    "tone": "neutral",
+    "context": "Project: EigenLayer\nTVL: $18B\nAVS Protocols: 31\nNarrative: restaking is heating up",
+    "draft": "Restaking is heating up, and EigenLayer already has 31 AVS protocols with $18B in TVL behind it.",
+    "output": "Restaking is heating up, and EigenLayer already has 31 AVS live with $18B in TVL behind it."
+  },
+  {
+    "id": "uniswap_volume",
+    "project": "Uniswap",
+    "topic": "milestone",
+    "tone": "analytical",
+    "context": "Project: Uniswap\nCumulative Volume: $2T\nCategory: DEX\nSignal: dominant onchain liquidity venue",
+    "draft": "Uniswap has crossed $2T in cumulative volume. That is why it still sits at the center of onchain liquidity.",
+    "output": "Uniswap has crossed $2T in cumulative volume. At this point it's just where a lot of onchain liquidity clears."
+  },
+  {
+    "id": "ethereum_price_action",
+    "project": "Ethereum",
+    "topic": "price_action",
+    "tone": "analytical",
+    "context": "Project: Ethereum\nCurrent Price: $4,000\n24h Change: up 4.2%\nNarrative: institutional flows are increasing",
+    "draft": "Ethereum is at $4,000, up 4.2% in 24h. Institutional flows are increasing, and price is starting to reflect it.",
+    "output": "ETH at $4,000, up 4.2% on the day. Feels like institutional flows are finally starting to print in price."
+  },
+  {
+    "id": "base_tvl_shift",
+    "project": "Base",
+    "topic": "milestone",
+    "tone": "neutral",
+    "context": "Project: Base\nTVL: $10B\nSignal: surpassed Optimism on TVL\nCategory: L2",
+    "draft": "Base just crossed $10B in TVL and passed Optimism on that metric. That is a real shift in L2 liquidity.",
+    "output": "Base just crossed $10B in TVL and passed Optimism on that metric. That's not noise anymore."
+  },
+  {
+    "id": "ondo_rwa_bid",
+    "project": "Ondo",
+    "topic": "milestone",
+    "tone": "neutral",
+    "context": "Project: Ondo\nMarket Cap: $3.5B\nSignal: tokenized treasuries keep pulling in capital\nCategory: RWA",
+    "draft": "Ondo is already at a $3.5B market cap as tokenized treasuries keep pulling in capital across the RWA market.",
+    "output": "Ondo at $3.5B while tokenized treasuries keep pulling in capital. The RWA bid still looks real."
+  },
+  {
+    "id": "hyperliquid_triple_ath",
+    "project": "Hyperliquid",
+    "topic": "milestone",
+    "tone": "analytical",
+    "context": "Project: Hyperliquid\n24h Volume: $21B\nOpen Interest: $4.7B\n24h Protocol Revenue: $9.5M\nNarrative: new all-time highs across the board",
+    "draft": "Hyperliquid printed $21B in volume, $4.7B in open interest, and $9.5M in revenue. The metrics are showing strong growth.",
+    "output": "Hyperliquid just printed $21B in 24h volume, $4.7B OI and $9.5M in daily revenue. That's a serious venue now."
+  },
+  {
+    "id": "horizon_rwa_deposits",
+    "project": "Horizon",
+    "topic": "milestone",
+    "tone": "neutral",
+    "context": "Project: Horizon\nDeposits: $200M\nCategory: RWA\nSignal: largest and fastest-growing RWA market",
+    "draft": "Horizon has crossed $200M in deposits. This reflects continued growth in the RWA market.",
+    "output": "Horizon just crossed $200M in deposits. For an RWA market, that kind of pace stands out."
+  },
+  {
+    "id": "celo_user_growth",
+    "project": "Celo",
+    "topic": "milestone",
+    "tone": "analytical",
+    "context": "Project: Celo\nNew Users: 5.2M\nPeriod: 2025\nNarrative: mobile-first onchain usage is showing up at scale\nCategory: L2",
+    "draft": "Celo added 5.2M new users in 2025. This shows growth in mobile-first onchain usage.",
+    "output": "Celo added roughly 5.2M new users in 2025. Mobile-first onchain usage is starting to look real at scale."
+  },
+  {
+    "id": "arbitrum_tbill_market",
+    "project": "Arbitrum",
+    "topic": "milestone",
+    "tone": "analytical",
+    "context": "Project: Arbitrum\nTokenized T-bill Market Cap: $270M\nNarrative: tokenized funds are reaching product-market fit fastest there\nCategory: L2",
+    "draft": "Tokenized T-bills on Arbitrum are above $270M in market cap. This shows growth in the RWA market.",
+    "output": "Tokenized T-bills on Arbitrum are already above $270M in market cap. That's what RWA product-market fit looks like."
+  },
+  {
+    "id": "near_intents_usage",
+    "project": "NEAR Intents",
+    "topic": "milestone",
+    "tone": "analytical",
+    "context": "Project: NEAR Intents\nAll-Time Volume: $3B\nSwaps: 6.4M\nUsers: 475K\nNarrative: intent-driven DeFi is finding real usage",
+    "draft": "NEAR Intents has reached $3B in volume with 6.4M swaps and 475K users. This shows growth in intent-based DeFi.",
+    "output": "NEAR Intents just crossed $3B in volume on 6.4M swaps from 475K users. Intent-based DeFi is actually finding usage."
+  },
+  {
+    "id": "usde_bybit_share",
+    "project": "USDe",
+    "topic": "milestone",
+    "tone": "analytical",
+    "context": "Project: USDe\nVenue: Bybit\nSupply: $400M\nComparison: surpassed USDC on the venue\nNarrative: stablecoin share is moving quickly",
+    "draft": "USDe on Bybit has surpassed USDC and is approaching $400M. This shows continued growth in stablecoin adoption.",
+    "output": "USDe on Bybit has already passed USDC and is closing in on $400M. Stablecoin share is moving faster than most people think."
+  }
+]

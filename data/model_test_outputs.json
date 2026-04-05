@@ -1,0 +1,77 @@
+[
+  {
+    "topic": "eigenlayer",
+    "context": "EigenCloud just hit $18B TVL with 31 AVS protocols",
+    "generated_tweet": "EigenLayer, en hızlı büyüyen L2'lerden biri oluyor. @Ozhar ile yaptığımız son chatty talk'ta @ethena_labs ve @eigenlayer'den bahsediyorduk. Konuşmalarımıza devam edeceğiz. Gelecek hafta görüşmek üzere!"
+  },
+  {
+    "topic": "eigenlayer",
+    "context": "Restaking narrative is heating up, EigenLayer leads",
+    "generated_tweet": "Bir sonraki epoch başlıyor. Restaking'a devam ediyoruz."
+  },
+  {
+    "topic": "ethereum",
+    "context": "ETH broke $4000, institutional flows increasing",
+    "generated_tweet": "4000 Fiyat Bileşiği 21.05.2025 Cuma günü saat 11.30'da yayınlanacak. @EkinTuncay ile beraber."
+  },
+  {
+    "topic": "ethereum",
+    "context": "Vitalik proposed EIP for blob space optimization",
+    "generated_tweet": "Bir sonraki blokta göreceğimiz en büyük değişiklik nedir? Bana göre bu blobların daha az maliyetli ve hızlı bir şekilde işlenmesidir. Bu ise Ethereum’ın ölçeklenebilirliğini artıracaktır. @gluk64 @Ozhar @karl_dot_tech @jinglejamOP @ben_a_adams @Memento_Bc @0xMert_ @cryptocom @PierceMyEar @Kiln_finance @ZyfAI_ @EntropyAdvisors @0xStolemeister @sammcingvale @EliHaims @Memento_Bc @ZyfAI_ @"
+  },
+  {
+    "topic": "defi",
+    "context": "Aave v4 launching with cross-chain liquidity",
+    "generated_tweet": "Bir sonraki Aave versiyonu, Aave V4, daha hızlı işlemeler ve daha düşük maliyetler sunacak. Cross-chain liquidity poolları ile birlikte, kullanıcılar en iyi fiyatlardan yararlanabilirken, yaratıcılar ise herhangi bir zincirde uygulamalar oluşturabilir."
+  },
+  {
+    "topic": "defi",
+    "context": "Uniswap hits $2T cumulative volume milestone",
+    "generated_tweet": "Uniswap v4 is the most active L2 market for USDC/USDT pairs 🔥"
+  },
+  {
+    "topic": "arbitrum",
+    "context": "Arbitrum STIP 2.0 passed, 100M ARB allocated",
+    "generated_tweet": "Arbitrum'daki en çok takipçiye sahip 30 hesap @arbitrum_xyz Arbitrum_xyz'de birlikte @arbitrum Arbitrum'da birlikte #OneCommunityOneChain Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da birlikte Arbitrum'da bir"
+  },
+  {
+    "topic": "base",
+    "context": "Base TVL hits $10B, surpassing Optimism",
+    "generated_tweet": "Base, Ethereum’da en hızlı büyüyen zincir. 3 ayda 4 kat büyüdü. 2 hafta önce 7,5B$ idi şimdi ise 10B$’u geçti. Bu trend hızında devam ederse önümüzdeki aylarda EVM zincirlerinde ikinci sırada yer alabilir."
+  },
+  {
+    "topic": "bitcoin",
+    "context": "Bitcoin ETF inflows hit record $1B daily",
+    "generated_tweet": "Bitcoin ETF'lerde geçen yılın en yüksek akışını ayarlayarak 1 milyon doları aştı."
+  },
+  {
+    "topic": "bitcoin",
+    "context": "Ordinals activity resurging with Runes launch",
+    "generated_tweet": "Bitcoin'te ne oluyor? 2025 yılı Bitcoin raporu @bitcoin_ istatistikleri #bitcoin #BTC"
+  },
+  {
+    "topic": "ai_crypto",
+    "context": "AI agent tokens pumping, Virtuals leading",
+    "generated_tweet": "İşte Binance AI'nin en iyi özelliklerini özetlediğimiz liste. Kullanımınıza göre en uygun fonk. seçimi yapabilirsiniz."
+  },
+  {
+    "topic": "ai_crypto",
+    "context": "Bittensor TAO hits ATH on decentralized AI hype",
+    "generated_tweet": "Bittensor’s Tokenized AI Ownership (TAO) is the first and only tokenized AI model network where every token holder has a say in the model’s future."
+  },
+  {
+    "topic": "meme",
+    "context": "Solana memecoins seeing 100x pumps daily",
+    "generated_tweet": "Bir gün önce #SolanaConf23’ten çıkanlar hala PumpTown'da! 🎵 @MilkRoadDaily'e göre, SoMeSo (SOMESO) ve Cheetah (CHEESE) en yüksek memecoins olarak sıralanıyor. Konferans hala devam ediyor. Solana'ya olan ilgiden haberdar olmak için kanalıma abone olabilirsiniz."
+  },
+  {
+    "topic": "market",
+    "context": "Altseason starting, BTC dominance dropping",
+    "generated_tweet": "Gündemdeki altcoinlara bakmak için @CoinGecko trending listesini kullanabilirsiniz. 🔥"
+  },
+  {
+    "topic": "macro",
+    "context": "Fed signals rate cuts, risk assets rallying",
+    "generated_tweet": "FED’den belli bir sinyal vermesiyle birlikte risk altındaki varlıkların fiyatları yükselmeye başladı. Risk altındaki varlıklar nedir? Bunlar genellikle hisseler, bazı komoditeler ve kriptolar. FED’den sinyal gelince bunların fiyatları yükseldi."
+  }
+]

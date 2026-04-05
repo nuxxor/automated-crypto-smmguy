@@ -1,0 +1,107 @@
+[
+  {
+    "topic": "eigenlayer",
+    "context": "EigenCloud just hit $18B TVL with 31 AVS protocols",
+    "generated_tweet": "EigenLayer is the new $18B TVL EigenCloud with 31 AVS protocols, including @PROJECT. EigenLayer enables developers to build on Ethereum and earn rewards for securing the network with their own tokens. 🧵",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "eigenlayer",
+    "context": "Restaking narrative is heating up, EigenLayer leads",
+    "generated_tweet": "Restaking is heating up, with EigenLayer leading the charge. The protocol is working to make restaking a reality by allowing validators to collateralize their stake across multiple protocols. #EigenLayer",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "ethereum",
+    "context": "ETH broke $4000, institutional flows increasing",
+    "generated_tweet": "Ethereum has broken $4000. Institutions are flowing into Ethereum at the highest rate since Q1 of last year. This is a big deal. Ethereum is becoming the de facto institutional blockchain. The next phase is here.",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "ethereum",
+    "context": "Vitalik proposed EIP for blob space optimization",
+    "generated_tweet": "Vitalik proposed EIP-5845 to optimize blob space in Ethereum, allowing for 16k of blob data (rather than the current 48k) with the same proof size. This change could allow for faster block times without sacrificing security or decentralization.",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "defi",
+    "context": "Aave v4 launching with cross-chain liquidity",
+    "generated_tweet": "Aave v4 is here, launching with cross-chain liquidity. That means you can borrow and lend on Ethereum, Arbitrum, Optimism, and L2s all at once. You’re going to love this.",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "defi",
+    "context": "Uniswap hits $2T cumulative volume milestone",
+    "generated_tweet": "Uniswap hits $2T cumulative volume milestone 🤯 $2 trillion of liquidity moving through one protocol. The future is decentralized finance. @PROJECT",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "arbitrum",
+    "context": "Arbitrum STIP 2.0 passed, 100M ARB allocated",
+    "generated_tweet": "Arbitrum has just passed the STIP 2.0 proposal allocating $100 million in ARB to community projects. This is a major milestone for Arbitrum as it moves towards decentralization.",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "base",
+    "context": "Base TVL hits $10B, surpassing Optimism",
+    "generated_tweet": "Base TVL hits $10B, surpassing Optimism. 🤯 A big milestone for the network that was just live for 2 months. How did they do it? The answer is simple: $BASE rewards. Airdrops can get you users but only token incentives can keep them.",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "bitcoin",
+    "context": "Bitcoin ETF inflows hit record $1B daily",
+    "generated_tweet": "Bitcoin ETF inflows hit record $1B daily 💲",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "bitcoin",
+    "context": "Ordinals activity resurging with Runes launch",
+    "generated_tweet": "Runes are the new hottest thing in Ordinals. They’re essentially a way to turn your NFTs into “real” Bitcoin. And it’s all because of the @PROJECT protocol.",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "ai_crypto",
+    "context": "AI agent tokens pumping, Virtuals leading",
+    "generated_tweet": "AI Agent tokens are pumping, with @PROJECT leading the charge.",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "ai_crypto",
+    "context": "Bittensor TAO hits ATH on decentralized AI hype",
+    "generated_tweet": "Bittensor is hitting all-time highs on the back of decentralized AI hype. If you believe in the future of AI, it's hard to bet against Bittensor.",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "meme",
+    "context": "Solana memecoins seeing 100x pumps daily",
+    "generated_tweet": "MEME IS THE NEW BOND YIELD. Solana memecoins are up 100% every day. 🤑",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "market",
+    "context": "Altseason starting, BTC dominance dropping",
+    "generated_tweet": "Altseason is starting 🤪 $BTC dominance is dropping 👇",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  },
+  {
+    "topic": "macro",
+    "context": "Fed signals rate cuts, risk assets rallying",
+    "generated_tweet": "Fed signals rate cuts, risk assets rally $BTC $ETH",
+    "attempts": 1,
+    "non_latin_ratio": 0.0
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "train": {
+    "total_examples": 66,
+    "sources": {
+      "manual_seed": 64,
+      "organic_rewrite": 2
+    },
+    "tasks": {
+      "rewrite": 35,
+      "generate": 31
+    },
+    "top_projects": {
+      "Aave": 7,
+      "Hyperliquid": 7,
+      "NEAR Intents": 6,
+      "USDe": 6,
+      "Arbitrum": 6,
+      "Base": 6,
+      "Uniswap": 5,
+      "Celo": 5,
+      "EigenLayer": 5,
+      "Horizon": 5,
+      "Ondo": 4,
+      "Ethereum": 4
+    }
+  },
+  "val": {
+    "total_examples": 16,
+    "sources": {
+      "organic_rewrite": 8,
+      "manual_seed": 8
+    },
+    "tasks": {
+      "rewrite": 11,
+      "generate": 5
+    },
+    "top_projects": {
+      "Aave": 4,
+      "Hyperliquid": 3,
+      "Ethereum": 2,
+      "Uniswap": 2,
+      "Ondo": 2,
+      "Horizon": 1,
+      "EigenLayer": 1,
+      "Celo": 1
+    }
+  }
+}

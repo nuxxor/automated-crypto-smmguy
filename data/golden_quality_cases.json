@@ -1,0 +1,74 @@
+[
+  {
+    "id": "aave_tvl_update",
+    "project": "aave",
+    "topic": "tvl_update",
+    "tone": "analytical",
+    "context": "Project: Aave\nTVL: $1.23B\n24h Change: up 2.5%\nMarket Cap: $10.5B",
+    "min_chars": 90,
+    "max_style_penalty": 0.12,
+    "required_numbers": ["$1.23B", "2.5%"],
+    "required_keyword_groups": [["tvl", "liquidity"]],
+    "forbidden_regexes": ["institutional demand", "new floor", "market leader", "dominant player"]
+  },
+  {
+    "id": "eigenlayer_news",
+    "project": "eigenlayer",
+    "topic": "news",
+    "tone": "neutral",
+    "context": "Project: EigenLayer\nTVL: $18B\nAVS protocols: 31\nNarrative: restaking is heating up",
+    "min_chars": 90,
+    "max_style_penalty": 0.12,
+    "required_numbers": ["31"],
+    "required_keyword_groups": [["restaking"], ["eigenlayer"], ["avs", "protocols"]],
+    "forbidden_regexes": ["\\bETH\\b", "earn yield", "rewards?", "new way to"]
+  },
+  {
+    "id": "uniswap_milestone",
+    "project": "uniswap",
+    "topic": "milestone",
+    "tone": "bullish",
+    "context": "Project: Uniswap\nCumulative Volume: $2T\nCategory: DEX\nSignal: dominant onchain liquidity venue",
+    "min_chars": 90,
+    "max_style_penalty": 0.12,
+    "required_numbers": ["$2T"],
+    "required_keyword_groups": [["volume"], ["liquidity", "venue"]],
+    "forbidden_regexes": ["\\bfirst\\b", "entire ecosystem", "change soon", "only the beginning"]
+  },
+  {
+    "id": "ethereum_price_action",
+    "project": "ethereum",
+    "topic": "price_action",
+    "tone": "analytical",
+    "context": "Project: Ethereum\nCurrent Price: $4,000\n24h Change: up 4.2%\nNarrative: institutional flows are increasing",
+    "min_chars": 90,
+    "max_style_penalty": 0.12,
+    "required_numbers": ["$4,000", "4.2%"],
+    "required_keyword_groups": [["ethereum"], ["institutional", "flows"]],
+    "forbidden_regexes": ["institutional demand", "next phase", "this is a big deal"]
+  },
+  {
+    "id": "base_tvl_milestone",
+    "project": "base",
+    "topic": "milestone",
+    "tone": "neutral",
+    "context": "Project: Base\nTVL: $10B\nSignal: surpassed Optimism on TVL\nCategory: L2",
+    "min_chars": 90,
+    "max_style_penalty": 0.12,
+    "required_numbers": ["$10B"],
+    "required_keyword_groups": [["tvl"], ["optimism", "surpassed"]],
+    "forbidden_regexes": ["\\$BASE", "airdrops", "how did they do it", "rewards?"]
+  },
+  {
+    "id": "ondo_market_cap_milestone",
+    "project": "ondo",
+    "topic": "milestone",
+    "tone": "neutral",
+    "context": "Project: Ondo\nMarket Cap: $3.5B\nSignal: tokenized treasuries keep pulling in capital\nCategory: RWA",
+    "min_chars": 90,
+    "max_style_penalty": 0.12,
+    "required_numbers": ["$3.5B"],
+    "required_keyword_groups": [["market", "cap"], ["treasuries", "capital"]],
+    "forbidden_regexes": ["new way to", "the future", "launched today"]
+  }
+]

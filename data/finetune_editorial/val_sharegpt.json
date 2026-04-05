@@ -1,0 +1,394 @@
+[
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Aave\nCategory: defi\nContent Type: milestone\nSource Facts: Aave protocol has generated $105 million in revenue so far in 2025. That’s already its highest annual total, with two and a half months left in the year.\n\nWeak draft:\nAave protocol has generated $105 million in revenue so far in 2025. This shows the product is continuing to grow.\n\nRewrite it into one clean tweet. Same facts, better taste, no hype."
+      },
+      {
+        "from": "gpt",
+        "value": "Aave protocol has generated $105 million in revenue so far in 2025. That’s already its highest annual total, with two and a half months left in the year."
+      }
+    ],
+    "metadata": {
+      "source": "organic_rewrite",
+      "task": "rewrite",
+      "project": "Aave",
+      "topic": "milestone",
+      "source_handle": "aave",
+      "score": 13
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Horizon Deposits: $200M Category: RWA Signal: largest and fastest-growing RWA market\n\nWeak draft:\nHorizon has crossed $200M in deposits. This reflects continued growth in the RWA market.\n\nRewrite it into one clean tweet. Same facts, better taste, no hype."
+      },
+      {
+        "from": "gpt",
+        "value": "Horizon just crossed $200M in deposits. For an RWA market, that kind of pace stands out."
+      }
+    ],
+    "metadata": {
+      "source": "manual_seed",
+      "project": "Horizon",
+      "topic": "milestone",
+      "tone": "neutral",
+      "seed_id": "horizon_rwa_deposits",
+      "task": "rewrite",
+      "prompt_variant": 1
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Aave\nCategory: defi\nContent Type: milestone\nSource Facts: Horizon crosses $200M deposits, making it the largest and fastest-growing RWA market.\n\nDraft:\nHorizon crosses $200M deposits, making it the largest and fastest-growing RWA market. This reflects continued liquidity growth.\n\nRewrite this so it sounds sharper and more human. Keep every supported fact."
+      },
+      {
+        "from": "gpt",
+        "value": "Horizon crosses $200M deposits, making it the largest and fastest-growing RWA market."
+      }
+    ],
+    "metadata": {
+      "source": "organic_rewrite",
+      "task": "rewrite",
+      "project": "Aave",
+      "topic": "milestone",
+      "source_handle": "aave",
+      "score": 12
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Hyperliquid\nCategory: defi\nContent Type: milestone\nSource Facts: Hyperliquid reached new all-time highs with $29B in 24h volume and $7.7M in 24h fees.\n\nDraft:\nHyperliquid reached new all-time highs with $29B in 24h volume and $7.7M in 24h fees. This shows the product is continuing to grow.\n\nRewrite this so it sounds sharper and more human. Keep every supported fact."
+      },
+      {
+        "from": "gpt",
+        "value": "Hyperliquid reached new all-time highs with $29B in 24h volume and $7.7M in 24h fees."
+      }
+    ],
+    "metadata": {
+      "source": "organic_rewrite",
+      "task": "rewrite",
+      "project": "Hyperliquid",
+      "topic": "milestone",
+      "source_handle": "HyperliquidX",
+      "score": 12
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Aave\nCategory: defi\nContent Type: milestone\nSource Facts: Aave's Horizon RWA market crossed $520 million deposits. The largest, fastest-growing market for RWA-backed loans.\n\nDraft to improve:\nAave's Horizon RWA market has reached $520 million deposits. This reflects continued liquidity growth.\n\nKeep the facts, lose the AI tone, and rewrite this into one edited tweet."
+      },
+      {
+        "from": "gpt",
+        "value": "Aave's Horizon RWA market crossed $520 million deposits. The largest, fastest-growing market for RWA-backed loans."
+      }
+    ],
+    "metadata": {
+      "source": "organic_rewrite",
+      "task": "rewrite",
+      "project": "Aave",
+      "topic": "milestone",
+      "source_handle": "aave",
+      "score": 14
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Ethereum Current Price: $4,000 24h Change: up 4.2% Narrative: institutional flows are increasing\n\nWrite the kind of tweet a sharp human editor would keep. Same facts, better taste, no filler."
+      },
+      {
+        "from": "gpt",
+        "value": "ETH at $4,000, up 4.2% on the day. Feels like institutional flows are finally starting to print in price."
+      }
+    ],
+    "metadata": {
+      "source": "manual_seed",
+      "project": "Ethereum",
+      "topic": "price_action",
+      "tone": "analytical",
+      "seed_id": "ethereum_price_action",
+      "task": "generate",
+      "prompt_variant": 2
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Uniswap Cumulative Volume: $2T Category: DEX Signal: dominant onchain liquidity venue\n\nDraft:\nUniswap has crossed $2T in cumulative volume. That is why it still sits at the center of onchain liquidity.\n\nRewrite this so it sounds sharper and more human. Keep every supported fact."
+      },
+      {
+        "from": "gpt",
+        "value": "Uniswap has crossed $2T in cumulative volume. At this point it's just where a lot of onchain liquidity clears."
+      }
+    ],
+    "metadata": {
+      "source": "manual_seed",
+      "project": "Uniswap",
+      "topic": "milestone",
+      "tone": "analytical",
+      "seed_id": "uniswap_volume",
+      "task": "rewrite",
+      "prompt_variant": 0
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Ethereum Current Price: $4,000 24h Change: up 4.2% Narrative: institutional flows are increasing\n\nWrite one tweet. Fact first, then one grounded implication."
+      },
+      {
+        "from": "gpt",
+        "value": "ETH at $4,000, up 4.2% on the day. Feels like institutional flows are finally starting to print in price."
+      }
+    ],
+    "metadata": {
+      "source": "manual_seed",
+      "project": "Ethereum",
+      "topic": "price_action",
+      "tone": "analytical",
+      "seed_id": "ethereum_price_action",
+      "task": "generate",
+      "prompt_variant": 0
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Hyperliquid\nCategory: defi\nContent Type: milestone\nSource Facts: Hyperliquid reached a new all-time high in open interest of >$2.0B. OI has hit a new ATH five days in a row.\n\nDraft to improve:\nHyperliquid reached a new all-time high in open interest of >$2.0B. This reflects continued market momentum.\n\nKeep the facts, lose the AI tone, and rewrite this into one edited tweet."
+      },
+      {
+        "from": "gpt",
+        "value": "Hyperliquid reached a new all-time high in open interest of >$2.0B. OI has hit a new ATH five days in a row."
+      }
+    ],
+    "metadata": {
+      "source": "organic_rewrite",
+      "task": "rewrite",
+      "project": "Hyperliquid",
+      "topic": "milestone",
+      "source_handle": "HyperliquidX",
+      "score": 14
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Aave\nCategory: defi\nContent Type: milestone\nSource Facts: Aave is home to over $5.5 billion in BTC, making it one of the largest DeFi use cases for Bitcoin.\n\nWeak draft:\nAave is home to over $5.5 billion in BTC, making it one of the largest DeFi use cases for Bitcoin. This reflects continued market momentum.\n\nRewrite it into one clean tweet. Same facts, better taste, no hype."
+      },
+      {
+        "from": "gpt",
+        "value": "Aave is home to over $5.5 billion in BTC, making it one of the largest DeFi use cases for Bitcoin."
+      }
+    ],
+    "metadata": {
+      "source": "organic_rewrite",
+      "task": "rewrite",
+      "project": "Aave",
+      "topic": "milestone",
+      "source_handle": "aave",
+      "score": 13
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: EigenLayer TVL: $18B AVS Protocols: 31 Narrative: restaking is heating up\n\nWrite one sharp tweet from this context. Keep it human, tight, and fully grounded."
+      },
+      {
+        "from": "gpt",
+        "value": "Restaking is heating up, and EigenLayer already has 31 AVS live with $18B in TVL behind it."
+      }
+    ],
+    "metadata": {
+      "source": "manual_seed",
+      "project": "EigenLayer",
+      "topic": "news",
+      "tone": "neutral",
+      "seed_id": "eigenlayer_restaking",
+      "task": "generate",
+      "prompt_variant": 1
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Hyperliquid\nCategory: defi\nContent Type: milestone\nSource Facts: Hyperliquid reached a new all-time high in 24h volume of >$8.5B. Open Interest also reached a new all-time high of >$3B.\n\nDraft to improve:\nHyperliquid reached a new all-time high in 24h volume of >$8.5B. This reflects continued market momentum.\n\nKeep the facts, lose the AI tone, and rewrite this into one edited tweet."
+      },
+      {
+        "from": "gpt",
+        "value": "Hyperliquid reached a new all-time high in 24h volume of >$8.5B. Open Interest also reached a new all-time high of >$3B."
+      }
+    ],
+    "metadata": {
+      "source": "organic_rewrite",
+      "task": "rewrite",
+      "project": "Hyperliquid",
+      "topic": "milestone",
+      "source_handle": "HyperliquidX",
+      "score": 14
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Celo New Users: 5.2M Period: 2025 Narrative: mobile-first onchain usage is showing up at scale Category: L2\n\nWrite one sharp tweet from this context. Keep it human, tight, and fully grounded."
+      },
+      {
+        "from": "gpt",
+        "value": "Celo added roughly 5.2M new users in 2025. Mobile-first onchain usage is starting to look real at scale."
+      }
+    ],
+    "metadata": {
+      "source": "manual_seed",
+      "project": "Celo",
+      "topic": "milestone",
+      "tone": "analytical",
+      "seed_id": "celo_user_growth",
+      "task": "generate",
+      "prompt_variant": 1
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Ondo Market Cap: $3.5B Signal: tokenized treasuries keep pulling in capital Category: RWA\n\nDraft:\nOndo is already at a $3.5B market cap as tokenized treasuries keep pulling in capital across the RWA market.\n\nRewrite this so it sounds sharper and more human. Keep every supported fact."
+      },
+      {
+        "from": "gpt",
+        "value": "Ondo at $3.5B while tokenized treasuries keep pulling in capital. The RWA bid still looks real."
+      }
+    ],
+    "metadata": {
+      "source": "manual_seed",
+      "project": "Ondo",
+      "topic": "milestone",
+      "tone": "neutral",
+      "seed_id": "ondo_rwa_bid",
+      "task": "rewrite",
+      "prompt_variant": 0
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Ondo Market Cap: $3.5B Signal: tokenized treasuries keep pulling in capital Category: RWA\n\nWrite one tweet. Fact first, then one grounded implication."
+      },
+      {
+        "from": "gpt",
+        "value": "Ondo at $3.5B while tokenized treasuries keep pulling in capital. The RWA bid still looks real."
+      }
+    ],
+    "metadata": {
+      "source": "manual_seed",
+      "project": "Ondo",
+      "topic": "milestone",
+      "tone": "neutral",
+      "seed_id": "ondo_rwa_bid",
+      "task": "generate",
+      "prompt_variant": 0
+    }
+  },
+  {
+    "conversations": [
+      {
+        "from": "system",
+        "value": "You write sharp, human-sounding crypto tweets from context.\n\nVoice rules:\n- Sound like an informed operator or analyst, not a brand intern.\n- Lead with the fact, then add one grounded implication.\n- Keep the writing clean, specific, and edited.\n- Use only claims and numbers supported by the context.\n- No hashtags, emojis, CTA filler, thread language, or slogan-y closers.\n- Avoid sterile phrasing like \"this shows growth\", \"this is a big deal\", or \"the trend is strong\".\n- Target roughly 90-160 characters unless the facts clearly need a little more room."
+      },
+      {
+        "from": "human",
+        "value": "Context:\nProject: Uniswap\nCategory: defi\nContent Type: milestone\nSource Facts: L2 volume on the Uniswap Protocol has nearly crossed $40B this month With Arbitrum, Unichain, and Base leading the way\n\nWeak draft:\nL2 volume on the Uniswap Protocol has nearly has reached $40B this month With Arbitrum, Unichain, and Base leading the way. This shows the product is continuing to grow.\n\nRewrite it into one clean tweet. Same facts, better taste, no hype."
+      },
+      {
+        "from": "gpt",
+        "value": "L2 volume on the Uniswap Protocol has nearly crossed $40B this month With Arbitrum, Unichain, and Base leading the way"
+      }
+    ],
+    "metadata": {
+      "source": "organic_rewrite",
+      "task": "rewrite",
+      "project": "Uniswap",
+      "topic": "milestone",
+      "source_handle": "Uniswap",
+      "score": 13
+    }
+  }
+]

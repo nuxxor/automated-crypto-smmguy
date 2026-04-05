@@ -1,0 +1,23 @@
+[
+  {
+    "id": "aave_tvl_review",
+    "project": "Aave",
+    "topic": "tvl_update",
+    "tone": "analytical",
+    "context": "Project: Aave\nTVL: $1.23B\n24h Change: up 2.5%\nMarket Cap: $10.5B"
+  },
+  {
+    "id": "lumen_partnership_review",
+    "project": "Lumen",
+    "topic": "news",
+    "tone": "neutral",
+    "context": "Project: Lumen\nAnnouncement: Lumen is integrating Chainlink CCIP for cross-chain vault rebalancing\nChains: Ethereum, Base, Arbitrum\nLaunch Timing: next week\nContext: the integration is meant to move stablecoin collateral between chains faster and with less manual routing"
+  },
+  {
+    "id": "nova_wallet_growth_review",
+    "project": "Nova Wallet",
+    "topic": "milestone",
+    "tone": "analytical",
+    "context": "Project: Nova Wallet\nNew Users: 1.1M\nTransactions in Q1: 12.6M\n30d Retention: 41%\nDistribution: gaming and social mini apps\nContext: embedded wallets are starting to work outside pure speculation"
+  }
+]
