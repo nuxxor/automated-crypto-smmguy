@@ -2,6 +2,14 @@
 
 Sanitized public copy of a crypto social content and reply automation system.
 
+This repository is built around AI-assisted crypto content operations:
+- draft reply generation for crypto-native accounts and narratives
+- trend-to-content idea generation
+- docs scraping plus RAG-backed research support
+- optional infographic and vision-assisted content workflows
+
+Local models, raw scrape outputs, review artifacts, caches, and private environment files were intentionally excluded from this public copy.
+
 This repo contains a set of pipelines for:
 - Data-grounded tweet generation (`src/generation/TweetPipeline`)
 - Daily trend → content idea generation (`src/ideas/generator.py`)
@@ -15,12 +23,27 @@ This project **does not post to Twitter/X**. It generates draft content, context
 - Python: `>=3.11`
 - Copy env template: `cp .env.example .env` and fill required keys.
 
-Install:
+Install from the repo root:
 - Base: `pip install -e .`
 - RAG extras (Qdrant + embeddings + scraper tooling): `pip install -e .[rag]`
 - Vision extras: `pip install -e .[vision]`
 - Infographic extras: `pip install -e .[infographic]`
 - Dev tools: `pip install -e .[dev]`
+
+## Included in this public copy
+
+- core application code under `src/`
+- CLI entrypoints under `cli/`
+- helper scripts under `scripts/`
+- example finetune/editorial datasets under `data/`
+- workflow docs under `docs/`
+
+## Not included
+
+- local model weights and compiled caches
+- raw tweet dumps and scraped document caches
+- local review/eval artifacts
+- private `.env` files and secrets
 
 ## CLI
 
