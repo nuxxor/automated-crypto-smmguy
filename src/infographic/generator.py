@@ -206,9 +206,8 @@ class InfographicGenerator:
         current_key = self.api_keys[self.current_key_index]
         genai.configure(api_key=current_key)
 
-        # Log which key is being used (mask most of it)
-        masked_key = f"{current_key[:10]}...{current_key[-4:]}"
-        print(f"[InfographicGenerator] Using API key #{self.current_key_index + 1}/{len(self.api_keys)}: {masked_key}")
+        # Log only the rotation slot, never any key fragment.
+        print(f"[InfographicGenerator] Using API key #{self.current_key_index + 1}/{len(self.api_keys)}")
 
         # Models
         self.image_model = genai.GenerativeModel(
