@@ -1,4 +1,4 @@
-# Crypto Social AI
+# Chainvoice
 
 Sanitized public copy of a crypto social content and reply automation system.
 
