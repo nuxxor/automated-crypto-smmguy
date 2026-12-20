@@ -5,6 +5,9 @@ Collect tweets from reference accounts and prepare for LLM fine-tuning.
 Usage:
     python scripts/collect_and_prepare_finetune.py
 
+Optional: set FINETUNE_X_PROVIDER=blipbird and BLIPBIRD_API_KEY for paid
+timeline reads. Pages are billed before the 400-post limit and quality filters.
+
 Output:
     - data/raw_tweets/{handle}.json - Raw tweet data
     - data/finetune/train.jsonl - Training data in chat format
@@ -13,6 +16,7 @@ Output:
 
 import asyncio
 import json
+import os
 import random
 from datetime import datetime
 from pathlib import Path
@@ -25,20 +29,6 @@ PROJECT_ROOT = Path(__file__).parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
 RAW_TWEETS_DIR = DATA_DIR / "raw_tweets"
 FINETUNE_DIR = DATA_DIR / "finetune"
-
-# Create directories
-RAW_TWEETS_DIR.mkdir(parents=True, exist_ok=True)
-FINETUNE_DIR.mkdir(parents=True, exist_ok=True)
-
-# API Config
-import os
-API_KEY = os.environ.get("TWITTER_API_KEY") or os.environ.get("TWITTERAPI_KEY")
-if not API_KEY:
-    raise ValueError(
-        "TWITTER_API_KEY environment variable is required (legacy: TWITTERAPI_KEY). "
-        "Set it in .env or export it."
-    )
-BASE_URL = "https://api.twitterapi.io"
 
 # Reference accounts
 REFERENCE_ACCOUNTS = {
@@ -69,52 +59,57 @@ async def fetch_user_tweets(
     max_tweets: int = 400,
 ) -> list[dict]:
     """Fetch tweets from a user with pagination."""
+    blipbird = os.getenv("FINETUNE_X_PROVIDER") == "blipbird"
+    if blipbird:
+        base_url = "https://api.blipbird.com"
+        key = os.getenv("BLIPBIRD_API_KEY", "").strip()
+        if not key:
+            raise ValueError("FINETUNE_X_PROVIDER=blipbird requires BLIPBIRD_API_KEY")
+    else:
+        base_url = "https://api.twitterapi.io"
+        key = os.getenv("TWITTER_API_KEY") or os.getenv("TWITTERAPI_KEY")
+        if not key:
+            raise ValueError("Set TWITTER_API_KEY (legacy: TWITTERAPI_KEY)")
+
+    seen_cursors = set()
     all_tweets = []
     cursor = None
 
     print(f"  Fetching tweets from @{username}...")
 
     while len(all_tweets) < max_tweets:
-        params = {"userName": username, "count": 40}
+        params = {"userName": username}
+        if not blipbird:
+            params["count"] = 40
         if cursor:
             params["cursor"] = cursor
 
-        try:
-            response = await client.get(
-                f"{BASE_URL}/twitter/user/last_tweets",
-                params=params,
-                headers={"X-API-Key": API_KEY},
-            )
-            response.raise_for_status()
-            data = response.json()
-
-            if "data" not in data or "tweets" not in data["data"]:
-                print(f"    No more tweets available")
-                break
-
-            tweets = data["data"]["tweets"]
-            if not tweets:
-                break
-
-            all_tweets.extend(tweets)
-            print(f"    Fetched {len(all_tweets)} tweets...")
-
-            # Check for next page - API uses has_next_page and next_cursor
-            has_next = data.get("has_next_page", False)
-            cursor = data.get("next_cursor")
-
-            if not has_next or not cursor:
-                break
-
-            # Rate limiting
-            await asyncio.sleep(0.3)
-
-        except httpx.HTTPStatusError as e:
-            print(f"    HTTP error: {e.response.status_code}")
+        # A failed page is not an empty timeline. Stop before publishing a partial split.
+        response = await client.get(
+            f"{base_url}/twitter/user/last_tweets",
+            params=params,
+            headers={"X-API-Key": key},
+            follow_redirects=False,
+        )
+        response.raise_for_status()
+        data = response.json()
+        timeline = data.get("data")
+        if data.get("status") == "error" or not isinstance(timeline, dict):
+            raise ValueError(f"Timeline unavailable for @{username}")
+        tweets = timeline.get("tweets")
+        if not isinstance(tweets, list):
+            raise ValueError(f"Invalid timeline for @{username}")
+        if not tweets:
             break
-        except Exception as e:
-            print(f"    Error: {e}")
+        all_tweets.extend(tweets)
+        print(f"    Fetched {len(all_tweets)} tweets...")
+        if len(all_tweets) >= max_tweets or not data.get("has_next_page"):
             break
+        cursor = data.get("next_cursor")
+        if not cursor or cursor in seen_cursors:
+            raise ValueError(f"Invalid timeline cursor for @{username}")
+        seen_cursors.add(cursor)
+        await asyncio.sleep(0.3)
 
     return all_tweets[:max_tweets]
 
@@ -243,6 +238,8 @@ def create_finetune_example(tweet: dict, handle: str, category: str) -> dict | N
 
 
 async def main():
+    RAW_TWEETS_DIR.mkdir(parents=True, exist_ok=True)
+    FINETUNE_DIR.mkdir(parents=True, exist_ok=True)
     print("=" * 60)
     print("Tweet Collection & Fine-tune Data Preparation")
     print("=" * 60)
@@ -289,6 +286,9 @@ async def main():
 
     print(f"\nTotal raw tweets collected: {sum(len(t) for t in all_raw_tweets.values())}")
     print(f"Total fine-tune examples: {len(all_finetune_examples)}")
+
+    if not all_finetune_examples:
+        raise RuntimeError("No training examples collected; existing splits left intact")
 
     # Shuffle and split into train/val
     random.shuffle(all_finetune_examples)
